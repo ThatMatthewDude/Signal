@@ -1,5 +1,325 @@
 [
   {
+    "id": "bec0fe3a3abee8ab",
+    "url": "https://philpapers.org/rec/HUASIA-2",
+    "title": "Huang, Wanhong: Scarcity in a Post-Labor Society: Historical Resources and Exchange Among Production Ecosystems",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.143117+00:00",
+    "first_shown_at": "2026-11-28T23:07:15.818170+00:00"
+  },
+  {
+    "id": "454a3121c996929b",
+    "url": "https://philpapers.org/rec/BROTDD-2",
+    "title": "Brown, David Rees: The Density Dial: Space, Matter and the Limits of Infinity",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.142952+00:00",
+    "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
+  },
+  {
+    "id": "56811f18f5277574",
+    "url": "https://philpapers.org/rec/MARTLB-4",
+    "title": "Marcovich, Barry: The Living Boundary: Reading the Past to Anchor the Future",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.142798+00:00",
+    "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
+  },
+  {
+    "id": "4d3a05d9bddc85cf",
+    "url": "https://philpapers.org/rec/FERTOL",
+    "title": "Ferrari, Edson Fernando: The Ontological Language and the Metaphysical Foundation of Intrinsic Characteristics of Beings in the Formal Metaphysics of Actualization",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.142739+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "21991fc354a646fb",
+    "url": "https://philpapers.org/rec/MARSDI-12",
+    "title": "Marcovich, Barry: Structural Duality II: From Bounded Observation to Unbounded Projection",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.142284+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "bd50d9c95cdc85b1",
+    "url": "https://philpapers.org/rec/SCHTNC-23",
+    "title": "Schrausser, Dietmar: The Nuremberg Chronicle 1493: Annotated transcriptions from the version of 1496, Bl. Iv to IXr",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.142217+00:00",
+    "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
+  },
+  {
+    "id": "754583b8d702cc3a",
+    "url": "https://philpapers.org/rec/REBCAO-2",
+    "title": "Rebacz, Andrzej: Constructive Alienness or Platonic Resonance? On the Diverging Informational Accessibility Between Humans and Artificial Minds",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.142150+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "f54d7473c762a250",
+    "url": "https://philpapers.org/rec/MARPAS-27",
+    "title": "Marcovich, Barry: Probability as Structure: Quantum Mechanics and the Unbounded Future",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.141997+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "11e0eb4f53015e6a",
+    "url": "https://philpapers.org/rec/BROTHQ",
+    "title": "Brown, David Rees: The Homemade Quilt: Form, Scale and the Limits of Workable Understanding",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.141832+00:00",
+    "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
+  },
+  {
+    "id": "34f4f93864963f4e",
+    "url": "https://philpapers.org/rec/HUATAO-9",
+    "title": "Huang, Wanhong: Topological Algebra, Operator-Algebraic Dynamics, and Dynamical Triangulation in Urban Science: Invariants of Urban Population, Economic Cycles, Climate Criticality, and Resilient Development",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.141680+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "3aea06e3be03efe8",
+    "url": "https://philpapers.org/rec/HUATAE",
+    "title": "Huang, Wanhong: Towards an Evolutionary Account of a Subject's Production Ecosystem: Human–AI Labor in a Post-Labor Era",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.141522+00:00",
+    "first_shown_at": "2026-11-28T23:07:15.818170+00:00"
+  },
+  {
+    "id": "5b9055c13c9b4b09",
+    "url": "https://philpapers.org/rec/MARTSO-134",
+    "title": "Marcovich, Barry: The Structure of Paradox: A Structural Investigation of the Fundamental Problems of Physics",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.141354+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "32278da33df7676c",
+    "url": "https://philpapers.org/rec/MALFCF",
+    "title": "Maley, Amos Jay: From Constraint Fields to Quantum Field Algebras",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.141194+00:00",
+    "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
+  },
+  {
+    "id": "3d2e0f353ff21f4d",
+    "url": "https://philpapers.org/rec/MARAAS-30",
+    "title": "Marcovich, Barry: Accumulation as Structure: The Measure of Enough",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.141036+00:00",
+    "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
+  },
+  {
+    "id": "a2d2df31214f6614",
+    "url": "https://philpapers.org/rec/MARTSO-133",
+    "title": "Marcovich, Barry: The Structure of the Cosmos: One Clock, Many Pasts",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.140879+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "f3143f7684584972",
+    "url": "https://philpapers.org/rec/SHASOA-2",
+    "title": "Shakhanov, Igor: Succession of a Subject at a Distance: What Is Transmitted and What Is Grown",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.140708+00:00",
+    "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
+  },
+  {
+    "id": "8fbb1aa631b11cfe",
+    "url": "https://philpapers.org/rec/BROTTF-8",
+    "title": "Brown, David Rees: The Three Faces of Matter: Time, Motion and Organization: A Foundational Reinterpretation",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.140526+00:00",
+    "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
+  },
+  {
+    "id": "306b7b6efca7cca9",
+    "url": "https://philpapers.org/rec/MAITFO-8",
+    "title": "Maibom, Marc: The Foundations of Special Relativity - A Structurally Completed Formulation",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.140327+00:00",
+    "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
+  },
+  {
+    "id": "8d75b469f923bb0a",
+    "url": "https://philpapers.org/rec/MARGAS-10",
+    "title": "Marcovich, Barry: Gravity as Structure: General Relativity and the Bounded Past",
+    "source": "PhilPapers",
+    "published_at": "2026-11-29T23:27:01.139971+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "e798261acbba3987",
+    "url": "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html",
+    "title": "Gen Z New Yorkers Can’t Afford to Skip This Line",
+    "source": "The New York Times",
+    "published_at": "2026-11-29T22:46:03+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "73979540d8790a23",
+    "url": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
+    "title": "Mike Love, a Founding Beach Boy Who Turned Litigious, Dies at 85",
+    "source": "The New York Times",
+    "published_at": "2026-11-29T22:32:45+00:00",
+    "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
+  },
+  {
+    "id": "448f8a7fd368abb9",
+    "url": "https://www.economist.com/europe/2026/11/29/spanish-voters-eject-pedro-sanchez-from-power",
+    "title": "Spanish voters eject Pedro Sánchez from power",
+    "source": "The Economist",
+    "published_at": "2026-11-29T22:30:56+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "35c7a2091b6e48e1",
+    "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
+    "title": "Turnout reaches levels rarely seen in 50 years.",
+    "source": "The New York Times",
+    "published_at": "2026-11-29T22:29:19+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "d8879da5f1d3e956",
+    "url": "https://vedder.io/misc/end_of_robot_learning.html",
+    "title": "The End of Robot Learning and the Last Research Agenda",
+    "source": "Hacker News",
+    "published_at": "2026-11-29T21:48:10+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "5319e59969737b21",
+    "url": "https://www.nytimes.com/2026/11/29/nyregion/new-york-state-senate-majority-leader.html",
+    "title": "Who Might Be the Next Leader of the New York State Senate?",
+    "source": "The New York Times",
+    "published_at": "2026-11-29T21:32:07+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "b9b99290b5a008c3",
+    "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+    "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+    "source": "BBC News",
+    "published_at": "2026-11-29T21:25:49+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "7978368930d627b8",
+    "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+    "title": "Harry Styles fan injured after falling from balcony at concert",
+    "source": "BBC News",
+    "published_at": "2026-11-29T21:00:57+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "51b5986f52500ede",
+    "url": "https://www.economist.com/business/2026/11/29/america-is-snatching-many-of-europes-best-founders",
+    "title": "America is snatching many of Europe’s best founders",
+    "source": "The Economist",
+    "published_at": "2026-11-29T20:53:47+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "3db9ae75f968e552",
+    "url": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html",
+    "title": "Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’",
+    "source": "The New York Times",
+    "published_at": "2026-11-29T19:30:15+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "3ac3f330dfed3877",
+    "url": "https://www.youtube.com/watch?v=G4MS3kxMv3k",
+    "title": "Does Everything Need an Explanation? | Peter van Inwagen",
+    "source": "Closer to Truth",
+    "published_at": "2026-11-29T19:30:01+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "bd9326c224971ac5",
+    "url": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html",
+    "title": "Mike Love’s 6 Essential Beach Boys Songs",
+    "source": "The New York Times",
+    "published_at": "2026-11-29T19:27:06+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "80864af442519aed",
+    "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+    "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+    "source": "The New York Times",
+    "published_at": "2026-11-29T19:23:39+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "9897c6a14f7b9e66",
+    "url": "https://ntlddata.com/applications/applicant/vercel-inc",
+    "title": "Vercel applies for .vercel TLD in ICANN 2026 – the namespace for AI slop begins",
+    "source": "Hacker News",
+    "published_at": "2026-11-29T18:49:21+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "8d756b50680ce3e5",
+    "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
+    "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+    "source": "The New York Times",
+    "published_at": "2026-11-29T18:03:31+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "b817c72d072e260c",
+    "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+    "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+    "source": "BBC News",
+    "published_at": "2026-11-29T17:36:28+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "1cbd5d1b1ca79c61",
+    "url": "https://www.nytimes.com/2026/11/29/us/somali-uber-driver-minneapolis-dead-mohamed-yusuf.html",
+    "title": "Somali Uber Driver Mohamed Yusuf Dies From Injuries 2 Weeks After Attack",
+    "source": "The New York Times",
+    "published_at": "2026-11-29T17:30:20+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "abb9f28457f67533",
+    "url": "https://arxiv.org/abs/2611.27425",
+    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "source": "Hacker News",
+    "published_at": "2026-11-29T17:12:02+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "aaaa49f6895cfc16",
+    "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
+    "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
+    "source": "The New York Times",
+    "published_at": "2026-11-29T17:09:20+00:00",
+    "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
+  },
+  {
+    "id": "3d324f5326faa046",
+    "url": "https://www.youtube.com/watch?v=coAwPgFwQAE",
+    "title": "Does Rejecting Religion Mean Rejecting God? | Alex O'Connor (Part 17 of 19)",
+    "source": "Closer to Truth",
+    "published_at": "2026-11-29T17:00:05+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "ed7d5a599c7f8148",
+    "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+    "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+    "source": "BBC News",
+    "published_at": "2026-11-29T14:47:03+00:00",
+    "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
+  },
+  {
     "id": "08b8d468a13a477d",
     "url": "https://philpapers.org/rec/NIASIV",
     "title": "Niami, Morteza: SLAVOJ ŽIŽEK",
@@ -16,67 +336,11 @@
     "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
   },
   {
-    "id": "56811f18f5277574",
-    "url": "https://philpapers.org/rec/MARTLB-4",
-    "title": "Marcovich, Barry: The Living Boundary: Reading the Past to Anchor the Future",
-    "source": "PhilPapers",
-    "published_at": "2026-11-29T14:41:32.562112+00:00",
-    "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
-  },
-  {
-    "id": "454a3121c996929b",
-    "url": "https://philpapers.org/rec/BROTDD-2",
-    "title": "Brown, David Rees: The Density Dial: Space, Matter and the Limits of Infinity",
-    "source": "PhilPapers",
-    "published_at": "2026-11-29T14:41:32.561985+00:00",
-    "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
-  },
-  {
     "id": "cbf47d18f97be67b",
     "url": "https://philpapers.org/rec/HUATAP-5",
     "title": "Huang, Wanhong: Towards A Preliminary Algebraic Meta-Framework for Evolutionary Legislative Drafting and Semantic Reasoning in Legal Proceedings",
     "source": "PhilPapers",
     "published_at": "2026-11-29T14:41:32.561858+00:00",
-    "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
-  },
-  {
-    "id": "3aea06e3be03efe8",
-    "url": "https://philpapers.org/rec/HUATAE",
-    "title": "Huang, Wanhong: Towards an Evolutionary Account of a Subject's Production Ecosystem: Human–AI Labor in a Post-Labor Era",
-    "source": "PhilPapers",
-    "published_at": "2026-11-29T14:41:32.561492+00:00",
-    "first_shown_at": "2026-11-28T23:07:15.818170+00:00"
-  },
-  {
-    "id": "11e0eb4f53015e6a",
-    "url": "https://philpapers.org/rec/BROTHQ",
-    "title": "Brown, David Rees: The Homemade Quilt: Form, Scale and the Limits of Workable Understanding",
-    "source": "PhilPapers",
-    "published_at": "2026-11-29T14:41:32.561369+00:00",
-    "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
-  },
-  {
-    "id": "32278da33df7676c",
-    "url": "https://philpapers.org/rec/MALFCF",
-    "title": "Maley, Amos Jay: From Constraint Fields to Quantum Field Algebras",
-    "source": "PhilPapers",
-    "published_at": "2026-11-29T14:41:32.561237+00:00",
-    "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
-  },
-  {
-    "id": "bd50d9c95cdc85b1",
-    "url": "https://philpapers.org/rec/SCHTNC-23",
-    "title": "Schrausser, Dietmar: The Nuremberg Chronicle 1493: Annotated transcriptions from the version of 1496, Bl. Iv to IXr",
-    "source": "PhilPapers",
-    "published_at": "2026-11-29T14:41:32.561176+00:00",
-    "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
-  },
-  {
-    "id": "3d2e0f353ff21f4d",
-    "url": "https://philpapers.org/rec/MARAAS-30",
-    "title": "Marcovich, Barry: Accumulation as Structure: The Measure of Enough",
-    "source": "PhilPapers",
-    "published_at": "2026-11-29T14:41:32.561052+00:00",
     "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
   },
   {
@@ -86,30 +350,6 @@
     "source": "PhilPapers",
     "published_at": "2026-11-29T14:41:32.560927+00:00",
     "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
-  },
-  {
-    "id": "306b7b6efca7cca9",
-    "url": "https://philpapers.org/rec/MAITFO-8",
-    "title": "Maibom, Marc: The Foundations of Special Relativity - A Structurally Completed Formulation",
-    "source": "PhilPapers",
-    "published_at": "2026-11-29T14:41:32.560791+00:00",
-    "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
-  },
-  {
-    "id": "8fbb1aa631b11cfe",
-    "url": "https://philpapers.org/rec/BROTTF-8",
-    "title": "Brown, David Rees: The Three Faces of Matter: Time, Motion and Organization: A Foundational Reinterpretation",
-    "source": "PhilPapers",
-    "published_at": "2026-11-29T14:41:32.560667+00:00",
-    "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
-  },
-  {
-    "id": "bec0fe3a3abee8ab",
-    "url": "https://philpapers.org/rec/HUASIA-2",
-    "title": "Huang, Wanhong: Scarcity in a Post-Labor Society: Historical Resources and Exchange Among Production Ecosystems",
-    "source": "PhilPapers",
-    "published_at": "2026-11-29T14:41:32.560534+00:00",
-    "first_shown_at": "2026-11-28T23:07:15.818170+00:00"
   },
   {
     "id": "f25ff39d610f24fc",
@@ -136,14 +376,6 @@
     "first_shown_at": "2026-11-25T16:26:13.836694+00:00"
   },
   {
-    "id": "f3143f7684584972",
-    "url": "https://philpapers.org/rec/SHASOA-2",
-    "title": "Shakhanov, Igor: Succession of a Subject at a Distance: What Is Transmitted and What Is Grown",
-    "source": "PhilPapers",
-    "published_at": "2026-11-29T14:41:32.559991+00:00",
-    "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
-  },
-  {
     "id": "df3890178e4c2231",
     "url": "https://philpapers.org/rec/FRAOOE-2",
     "title": "Fraga Pires, Eduardo: O objeto e a diferença — determinação, experiência e limites da ontologia",
@@ -152,20 +384,20 @@
     "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
   },
   {
-    "id": "73979540d8790a23",
-    "url": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
-    "title": "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85",
-    "source": "The New York Times",
-    "published_at": "2026-11-29T14:16:25+00:00",
-    "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
-  },
-  {
     "id": "6dead00c43de7b67",
     "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-    "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+    "title": "Switzerland votes to ease strict arms export rules",
     "source": "BBC News",
     "published_at": "2026-11-29T14:09:46+00:00",
     "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
+  },
+  {
+    "id": "2c9890a2416ba213",
+    "url": "https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/",
+    "title": "Heavy-lift drones deliver 55 tonnes of solar panels to live site",
+    "source": "Hacker News",
+    "published_at": "2026-11-29T13:58:22+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
   },
   {
     "id": "b7575d6b4104d9ce",
@@ -189,14 +421,6 @@
     "title": "The Sunday — November 29",
     "source": "Tangle",
     "published_at": "2026-11-29T12:52:00+00:00",
-    "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
-  },
-  {
-    "id": "ed7d5a599c7f8148",
-    "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-    "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
-    "source": "BBC News",
-    "published_at": "2026-11-29T12:51:56+00:00",
     "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
   },
   {
@@ -272,12 +496,12 @@
     "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
   },
   {
-    "id": "aaaa49f6895cfc16",
-    "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
-    "title": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout",
+    "id": "8360d2d7d39955dd",
+    "url": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+    "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
     "source": "The New York Times",
-    "published_at": "2026-11-29T10:01:50+00:00",
-    "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
+    "published_at": "2026-11-29T10:01:55+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
   },
   {
     "id": "2919c503bc353044",
@@ -286,6 +510,14 @@
     "source": "The New York Times",
     "published_at": "2026-11-29T10:00:40+00:00",
     "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
+  },
+  {
+    "id": "3e2bef61396e0cdd",
+    "url": "https://www.nytimes.com/2026/11/29/realestate/talasnal-portugal-one-man-town.html",
+    "title": "A Town in Portugal Is Home to Just One Full-Time Resident",
+    "source": "The New York Times",
+    "published_at": "2026-11-29T10:00:14+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
   },
   {
     "id": "ff8141bf1e4a3d24",
@@ -300,7 +532,7 @@
     "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
     "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
     "source": "The New York Times",
-    "published_at": "2026-11-29T08:49:35+00:00",
+    "published_at": "2026-11-29T08:49:36+00:00",
     "first_shown_at": "2026-11-29T14:45:10.874317+00:00"
   },
   {
@@ -594,7 +826,7 @@
   {
     "id": "510b3396ef62740b",
     "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
-    "title": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
+    "title": "Subnautica 2 will be getting its first big update next week, with a Leviathan overhaul, an amphibious mech suit and more",
     "source": "Rock Paper Shotgun",
     "published_at": "2026-11-28T22:52:00+00:00",
     "first_shown_at": "2026-11-28T23:07:15.818170+00:00"
@@ -2965,238 +3197,6 @@
     "title": "Jensen Huang’s bail-out will not be the AI boom’s last",
     "source": "The Economist",
     "published_at": "2026-11-25T21:09:28+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "0e45142ed133be39",
-    "url": "https://www.economist.com/middle-east-and-africa/2026/11/25/tourists-are-starting-to-return-to-syria",
-    "title": "Tourists are starting to return to Syria",
-    "source": "The Economist",
-    "published_at": "2026-11-25T20:44:46+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "410865767d43294c",
-    "url": "https://www.nytimes.com/2026/11/25/us/politics/texas-border-legal-settlement-trump.html",
-    "title": "Border Barrier Cannot be Removed for Decades, Texas Republicans and D.O.J. Agree",
-    "source": "The New York Times",
-    "published_at": "2026-11-25T20:19:48+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "85afbb6f24cce53d",
-    "url": "https://www.nytimes.com/2026/11/25/opinion/nyc-jeffries-schumer-mamdani-aoc-trump.html",
-    "title": "The Ensemble Cast of a New York Sitcom Is Suddenly Running the Country",
-    "source": "The New York Times",
-    "published_at": "2026-11-25T19:58:21+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "15e40e786e98e14a",
-    "url": "https://www.economist.com/china/2026/11/25/nuclear-arms-control-is-on-hold-until-china-catches-up",
-    "title": "Nuclear-arms control is on hold until China catches up",
-    "source": "The Economist",
-    "published_at": "2026-11-25T19:48:17+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "01c5afa572c4d99f",
-    "url": "https://www.bbc.co.uk/news/articles/cxj05mv723r2o?at_medium=RSS&at_campaign=rss",
-    "title": "Israeli judges recommend dropping most serious charges against Netanyahu",
-    "source": "BBC News",
-    "published_at": "2026-11-25T19:47:39+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "e985cff163de6f0f",
-    "url": "https://www.bbc.co.uk/news/videos/c3x29v11ed1xo?at_medium=RSS&at_campaign=rss",
-    "title": "What we know about Trump's Thanksgiving tariffs",
-    "source": "BBC News",
-    "published_at": "2026-11-25T19:38:05+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "dbea7e0a9365d0f3",
-    "url": "https://www.nytimes.com/2026/11/24/business/medicare-hospice-caps-patients-lose-care.html",
-    "title": "Medicare Hospice Caps Leave Patients Without Care",
-    "source": "The New York Times",
-    "published_at": "2026-11-25T19:35:44+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "a0a28e2a695aced4",
-    "url": "https://www.youtube.com/watch?v=6PVYR3RSbH4",
-    "title": "Does God Explain Design or Create a Bigger Mystery? | Bede Rundle",
-    "source": "Closer to Truth",
-    "published_at": "2026-11-25T19:30:32+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "0f5631116687db52",
-    "url": "https://www.propublica.org/article/fda-prescription-generic-medication-testing",
-    "title": "FDA to Expand Prescription Drug Testing After ProPublica Revealed Safety Concerns",
-    "source": "ProPublica",
-    "published_at": "2026-11-25T19:30:00+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "1c6eb8df23efe6a8",
-    "url": "https://www.noahpinion.blog/p/how-to-make-thanksgiving-even-better",
-    "title": "How to make Thanksgiving even better",
-    "source": "Noahpinion",
-    "published_at": "2026-11-25T19:23:28+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "bf1e506850e4efd4",
-    "url": "https://www.economist.com/united-states/2026/11/25/do-americans-have-a-right-to-own-assault-rifles",
-    "title": "Do Americans have a right to own assault rifles?",
-    "source": "The Economist",
-    "published_at": "2026-11-25T19:13:48+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "247ac2991685de6c",
-    "url": "https://arxiv.org/abs/2611.34936v1",
-    "title": "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses",
-    "source": "arXiv",
-    "published_at": "2026-11-25T18:59:36+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "8275852e975d2ffa",
-    "url": "https://arxiv.org/abs/2611.34932v1",
-    "title": "MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References",
-    "source": "arXiv",
-    "published_at": "2026-11-25T18:59:23+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "cc4a26918340bd41",
-    "url": "https://arxiv.org/abs/2611.34925v1",
-    "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
-    "source": "arXiv",
-    "published_at": "2026-11-25T18:58:56+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "2a4e9ca5f100373b",
-    "url": "https://arxiv.org/abs/2611.34915v1",
-    "title": "Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation",
-    "source": "arXiv",
-    "published_at": "2026-11-25T18:57:52+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "26b8c5363b893af1",
-    "url": "https://arxiv.org/abs/2611.34914v1",
-    "title": "Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs",
-    "source": "arXiv",
-    "published_at": "2026-11-25T18:57:29+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "c63f2b8e26fb3723",
-    "url": "https://www.bbc.co.uk/news/articles/ckp80mjr9emyo?at_medium=RSS&at_campaign=rss",
-    "title": "Colombian police storm supermarket to free 76 held hostage for 17 hours",
-    "source": "BBC News",
-    "published_at": "2026-11-25T18:41:33+00:00",
-    "first_shown_at": "2026-11-25T16:26:13.836694+00:00"
-  },
-  {
-    "id": "c21072e8a8e1311f",
-    "url": "https://arxiv.org/abs/2611.34884v1",
-    "title": "FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation",
-    "source": "arXiv",
-    "published_at": "2026-11-25T18:40:47+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "fe906303c1ca6f3a",
-    "url": "https://www.economist.com/science-and-technology/2026/11/25/for-most-mothers-mental-health-improves-after-birth",
-    "title": "For most mothers, mental health improves after birth",
-    "source": "The Economist",
-    "published_at": "2026-11-25T18:36:31+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "07aff8529387b3ae",
-    "url": "https://arxiv.org/abs/2611.34864v1",
-    "title": "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies",
-    "source": "arXiv",
-    "published_at": "2026-11-25T18:30:43+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "15e650823a7d2506",
-    "url": "https://arxiv.org/abs/2611.34862v1",
-    "title": "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding",
-    "source": "arXiv",
-    "published_at": "2026-11-25T18:29:36+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "85ca1b671832d84c",
-    "url": "https://www.economist.com/science-and-technology/2026/11/25/why-mathematicians-must-rely-on-machines-to-check-new-results",
-    "title": "Why mathematicians must rely on machines to check new results",
-    "source": "The Economist",
-    "published_at": "2026-11-25T18:23:57+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "333b99e583c5653c",
-    "url": "https://arxiv.org/abs/2611.34849v1",
-    "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
-    "source": "arXiv",
-    "published_at": "2026-11-25T18:23:41+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "91001da6412fbf8c",
-    "url": "https://arxiv.org/abs/2611.34811v1",
-    "title": "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction",
-    "source": "arXiv",
-    "published_at": "2026-11-25T17:59:24+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "9edbd4c240ef821c",
-    "url": "https://www.economist.com/podcasts/2026/11/25/why-darwinism-is-misunderstood",
-    "title": "Why Darwinism is misunderstood",
-    "source": "The Economist",
-    "published_at": "2026-11-25T17:42:16+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "ae408028ddef5a02",
-    "url": "https://arxiv.org/abs/2611.34778v1",
-    "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
-    "source": "arXiv",
-    "published_at": "2026-11-25T17:39:10+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "b3bb6f9c59ebe698",
-    "url": "https://arxiv.org/abs/2611.34764v1",
-    "title": "Anytime-Valid Sequential Verification for Sensing-Efficient Robot Navigation under Perception Uncertainty",
-    "source": "arXiv",
-    "published_at": "2026-11-25T17:32:43+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "a8e9ed99c9aed1bc",
-    "url": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
-    "title": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
-    "source": "BBC News",
-    "published_at": "2026-11-25T17:30:16+00:00",
-    "first_shown_at": "2026-11-25T16:26:13.836694+00:00"
-  },
-  {
-    "id": "bbbcdcbb9f1e3857",
-    "url": "https://www.youtube.com/watch?v=LrK3v0rQDXo",
-    "title": "Why Becoming Comes Before Time | Andrew M. Davis",
-    "source": "Closer to Truth",
-    "published_at": "2026-11-25T17:30:02+00:00",
     "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
   }
 ]
