@@ -1,5 +1,533 @@
 [
   {
+    "id": "0c5707c25a12b56f",
+    "url": "https://philpapers.org/rec/HUAUQY",
+    "title": "Huang, Gavin: 根本相互关系模型 — 万物理论的一种本体论替代方案(第一部分)",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.898836+00:00",
+    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "956b52ebdc48063e",
+    "url": "https://philpapers.org/rec/HUAEAN",
+    "title": "Huang, Wanhong: Equilibrium and Norm Manifestation: A Multi-Scale Dynamical, Non-Dualist, and Fock-Space Investigation of Initial Relational Structure and Norm Formation in AI-Human Communities",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.898679+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "e8ba1f8cd51ef305",
+    "url": "https://philpapers.org/rec/WATTID-2",
+    "title": "Waterman, Alastair: The Intrinsicality Dilemma: Acquaintance, Perspective and the Russellian Inference",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.898384+00:00",
+    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "b2d550ba34609dbc",
+    "url": "https://philpapers.org/rec/HUAIIA-2",
+    "title": "Huang, Wanhong: Injustice in a Generative Behavioral Taxonomy",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.898214+00:00",
+    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "6d6e21cff6d46c64",
+    "url": "https://philpapers.org/rec/AVEWII",
+    "title": "Avehoe, Komla Delali Joël: Why It Is Reasonable to Fear Death: Death as the Centre of an Uncertain Whole",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.898157+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "630e13ceed3a8181",
+    "url": "https://philpapers.org/rec/FRUTIO-3",
+    "title": "Fruchter, Peter: The Incommensurability of Error and Nonsense: An AI Hallucination Interception and Creativity Blueprint",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.898091+00:00",
+    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "a3ca434bd675db57",
+    "url": "https://philpapers.org/rec/HUASON",
+    "title": "Huang, Wanhong: Strategies of Neutrality: A Discussion from a Dynamical Systems Perspective",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.897933+00:00",
+    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "f9daeb6c38e73574",
+    "url": "https://philpapers.org/rec/NIAMEA",
+    "title": "Niami, Morteza: modal erosion",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.897785+00:00",
+    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "21991fc354a646fb",
+    "url": "https://philpapers.org/rec/MARSDI-12",
+    "title": "Marcovich, Barry: Structural Duality II: From Bounded Observation to Unbounded Projection",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.897636+00:00",
+    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "fe2788756ed14328",
+    "url": "https://philpapers.org/rec/GUOSIT-15",
+    "title": "Guo, Zhiyi: Studies in the Philosophy of Language (14): Grice’s Cooperative Principle and Super-Existence Speech Act Theory",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.897486+00:00",
+    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "bb800b2f58182052",
+    "url": "https://philpapers.org/rec/HUAPET",
+    "title": "Huang, Wanhong: Provisional Empirical Tests of the Criticality Hypothesis of International Politics: Multi-Scale Evidence, Statistical Falsification, Topological Diagnostics, and Custodial Governance (1945–2026)",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.897302+00:00",
+    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "d8878725e258ba0a",
+    "url": "https://philpapers.org/rec/MARPAS-28",
+    "title": "Marcovich, Barry: Perspective as Structure: Special Relativity and the Observer's Present",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.897152+00:00",
+    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
+  },
+  {
+    "id": "a8f99147bfa01100",
+    "url": "https://philpapers.org/rec/STASTA-12",
+    "title": "Stango, Marco: St. Thomas Aquinas on the Individuation of the Intellectual Soul",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.897090+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "a31db193d713b0bd",
+    "url": "https://philpapers.org/rec/KARTRO-22",
+    "title": "Karimi, Saeid & Tabatabaei, Morteza: The Role of the First-Person Perspective in Critiquing Physicalist Theories in Contemporary Philosophy of Mind",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.896927+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "bebd3cab946f789c",
+    "url": "https://philpapers.org/rec/HUAGRO-2",
+    "title": "Huang, Wanhong: Global Report on Generative Wealth in Urban Design",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.896735+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "c68a7e192566cf95",
+    "url": "https://philpapers.org/rec/FEROEA-6",
+    "title": "Ferrari, Edson Fernando: On Existence and Reality in the Formal Metaphysics of Actualization",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.896682+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "d78bf915374266cc",
+    "url": "https://philpapers.org/rec/LATNEO-2",
+    "title": "Latham, Andrew J. ; Lee-Tory, Jordan ; Li, Rita ; Miller, Kristie ; Pan, Shen & Pedersen, Rasmus: Normative Evaluation of Future-Bias: Empirically Investigating the Emotion/Attention Asymmetry, Negativity Bias, and Temporal Relief",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.896624+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "d34fd237de5779b2",
+    "url": "https://philpapers.org/rec/DEABTC-2",
+    "title": "De Angelis, J. Anthony: Before the Capacity to Experience: The Constitutional Priority of Participation over Mental Primacy",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.896563+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "64a2b09d3325a80e",
+    "url": "https://philpapers.org/rec/BRAWII-6",
+    "title": "Braddon-Mitchell, David ; Martin-Ordas, Gema ; Michaelian, K. & Miller, Kristie: What is it to represent events as past or future?",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.896482+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "cd4923c93e75ca0a",
+    "url": "https://philpapers.org/rec/RODAFD-9",
+    "title": "Rodrigues, André Henrique: A FILOSOFIA DE SPINOZA SOBRE OS TEMAS DE DEUS E DA RELIGIÃO",
+    "source": "PhilPapers",
+    "published_at": "2026-12-01T08:02:02.896257+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "280ddbd911ef6b91",
+    "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+    "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+    "source": "BBC News",
+    "published_at": "2026-12-01T07:59:30+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "f7d870e153309f99",
+    "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+    "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+    "source": "BBC News",
+    "published_at": "2026-12-01T07:33:52+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "08474c89615a51e1",
+    "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+    "title": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
+    "source": "The New York Times",
+    "published_at": "2026-12-01T06:47:05+00:00",
+    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "358aba7c4086d89d",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+    "title": "Eight people arrested in Australia for allegedly assisting fugitive who gunned down police",
+    "source": "BBC News",
+    "published_at": "2026-12-01T06:41:45+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "25c13d026234fe15",
+    "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+    "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+    "source": "BBC News",
+    "published_at": "2026-12-01T06:12:20+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "bf9e968866a48de7",
+    "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+    "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+    "source": "The New York Times",
+    "published_at": "2026-12-01T06:07:08+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "f5f91d6cd990874f",
+    "url": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
+    "title": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
+    "source": "The New York Times",
+    "published_at": "2026-12-01T06:04:05+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "54314f0f7652b8b2",
+    "url": "https://www.nytimes.com/2026/12/01/opinion/david-lammy-brexit-trump.html",
+    "title": "I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America.",
+    "source": "The New York Times",
+    "published_at": "2026-12-01T06:00:04+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "2312ef6cbff14e3c",
+    "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html",
+    "title": "Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings",
+    "source": "The New York Times",
+    "published_at": "2026-12-01T05:13:12+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "aac4683b05c64310",
+    "url": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
+    "title": "Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
+    "source": "The New York Times",
+    "published_at": "2026-12-01T05:01:09+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "2e0ae6efa8654073",
+    "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
+    "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
+    "source": "The New York Times",
+    "published_at": "2026-12-01T05:01:06+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "707926b67f6e4938",
+    "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html",
+    "title": "Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be",
+    "source": "The New York Times",
+    "published_at": "2026-12-01T02:44:37+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "96cea8f649bd739c",
+    "url": "https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before",
+    "title": "Humanity was hitting a wall before AI came",
+    "source": "Noahpinion",
+    "published_at": "2026-12-01T02:07:08+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "9bb08a4a46d14224",
+    "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+    "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+    "source": "BBC News",
+    "published_at": "2026-12-01T02:05:08+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "e4224b3c00f82a11",
+    "url": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+    "title": "Judge Delays Execution of Fort Hood Shooter",
+    "source": "The New York Times",
+    "published_at": "2026-12-01T01:41:38+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "98864facd50c9ded",
+    "url": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
+    "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+    "source": "BBC News",
+    "published_at": "2026-12-01T00:57:54+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "e098fbb5b984fe7d",
+    "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+    "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+    "source": "BBC News",
+    "published_at": "2026-12-01T00:40:19+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "2ea9e28b2427875e",
+    "url": "https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html",
+    "title": "Melania Trump’s Christmas Decorations: Flowers, Ribbons and a Hologram",
+    "source": "The New York Times",
+    "published_at": "2026-12-01T00:34:14+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "2ab2a94cee4edb79",
+    "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+    "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+    "source": "BBC News",
+    "published_at": "2026-12-01T00:21:48+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "1e1be0b6fe0dbd27",
+    "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+    "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+    "source": "BBC News",
+    "published_at": "2026-12-01T00:04:39+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "1874cc3ddf86d179",
+    "url": "https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html",
+    "title": "An Earthquake Rattled Nerves in L.A. Now Comes a ‘Life-Threatening’ Storm.",
+    "source": "The New York Times",
+    "published_at": "2026-11-30T23:59:11+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "60462c94dfdc93cc",
+    "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
+    "title": "A White House Ally Could Soon Assume Watchdog Role",
+    "source": "The New York Times",
+    "published_at": "2026-11-30T23:25:30+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "8c46ffa67fdb0597",
+    "url": "https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html",
+    "title": "What the Senate Rumble Between Schumer and Van Hollen Means for Democrats",
+    "source": "The New York Times",
+    "published_at": "2026-11-30T23:19:23+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "743e01256c4db317",
+    "url": "https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html",
+    "title": "Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.",
+    "source": "The New York Times",
+    "published_at": "2026-11-30T23:04:33+00:00",
+    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "0b86def55011558f",
+    "url": "https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html",
+    "title": "Rockettes Director Abruptly Departs After Debut of ‘Edgy’ Dance",
+    "source": "The New York Times",
+    "published_at": "2026-11-30T22:35:24+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "a7d1589250046e60",
+    "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+    "title": "Estonia's border shutdown with Russia poses dilemma for families",
+    "source": "BBC News",
+    "published_at": "2026-11-30T22:03:24+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "eb552ca216d8fe4b",
+    "url": "https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
+    "title": "Spain’s election shows how bad housing policy poisons politics",
+    "source": "The Economist",
+    "published_at": "2026-11-30T21:43:45+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "e5f2becedcd05c90",
+    "url": "https://www.economist.com/china/2026/11/30/xi-jinpings-purges-unnerve-officials-and-puzzle-everyone-else",
+    "title": "Xi Jinping’s purges unnerve officials and puzzle everyone else",
+    "source": "The Economist",
+    "published_at": "2026-11-30T21:40:17+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "26d7e1db448bf2a9",
+    "url": "https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html",
+    "title": "Health Care Is the Affordability Crisis",
+    "source": "The New York Times",
+    "published_at": "2026-11-30T21:34:15+00:00",
+    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "cdfad804ac077164",
+    "url": "https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country",
+    "title": "China’s AI entrepreneurs are trying to leave the country",
+    "source": "The Economist",
+    "published_at": "2026-11-30T21:33:04+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "0e7309f32396590b",
+    "url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
+    "title": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
+    "source": "The New York Times",
+    "published_at": "2026-11-30T21:05:30+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "b4e324b465fafd03",
+    "url": "https://www.economist.com/middle-east-and-africa/2026/11/30/binyamin-netanyahu-is-determined-to-cling-to-power",
+    "title": "Binyamin Netanyahu is determined to cling to power",
+    "source": "The Economist",
+    "published_at": "2026-11-30T21:03:53+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "79ebd8c815f7c226",
+    "url": "https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html",
+    "title": "For L.A. Mayor Karen Bass, Relief and a Few Regrets",
+    "source": "The New York Times",
+    "published_at": "2026-11-30T20:32:16+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "b53c60adda5b3974",
+    "url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
+    "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+    "source": "BBC News",
+    "published_at": "2026-11-30T20:30:14+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "88d68da1217580d6",
+    "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+    "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+    "source": "BBC News",
+    "published_at": "2026-11-30T20:25:07+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "54268d754ab74f7c",
+    "url": "https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier",
+    "title": "Watermarking AI-generated text is getting easier",
+    "source": "The Economist",
+    "published_at": "2026-11-30T19:41:54+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "8df9731d3875a73a",
+    "url": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
+    "title": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind",
+    "source": "The New York Times",
+    "published_at": "2026-11-30T19:39:30+00:00",
+    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "5d106cb73df31cb5",
+    "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+    "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+    "source": "BBC News",
+    "published_at": "2026-11-30T19:37:09+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "910b8e5dfa536526",
+    "url": "https://www.youtube.com/watch?v=mutTALxbXMQ",
+    "title": "Could the Universe Explain Its Own Existence? | David Shatz",
+    "source": "Closer to Truth",
+    "published_at": "2026-11-30T19:30:35+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "9a3f4ade229693d7",
+    "url": "https://www.bloomberg.com/opinion/newsletters/2026-11-30/you-can-naked-short-at-night",
+    "title": "You Can Naked Short at Night",
+    "source": "Money Stuff",
+    "published_at": "2026-11-30T19:29:52+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "dd096f080d40f872",
+    "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+    "title": "What Spain's election means for Europe",
+    "source": "BBC News",
+    "published_at": "2026-11-30T19:23:04+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "5a85dcbfd0a6e650",
+    "url": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
+    "title": "Meat is getting more expensive—except pork",
+    "source": "The Economist",
+    "published_at": "2026-11-30T19:14:44+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "fb6e2a7c6c239be0",
+    "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+    "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+    "source": "BBC News",
+    "published_at": "2026-11-30T18:41:40+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "d2475185545c51f5",
+    "url": "https://alexanderpruss.blogspot.com/2026/11/more-on-substantial-change-and.html",
+    "title": "More on substantial change and simultaneous causation",
+    "source": "Alexander Pruss's Blog",
+    "published_at": "2026-11-30T18:15:12+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "f2c347626550ff61",
+    "url": "https://www.economist.com/culture/2026/11/30/why-kids-love-and-parents-hate-dog-man",
+    "title": "Why kids love (and parents hate) “Dog Man”",
+    "source": "The Economist",
+    "published_at": "2026-11-30T18:10:20+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "66d9126770be28a0",
+    "url": "https://www.rockpapershotgun.com/ea-turn-biowares-website-into-a-corporate-tombstone-leading-fans-to-independently-archive-18-years-worth-of-mass-effect-and-dragon-age-blogs-and-news",
+    "title": "EA turn BioWare's website into a corporate tombstone, leading fans to independently archive 18 years worth of Mass Effect and Dragon Age blogs and news",
+    "source": "Rock Paper Shotgun",
+    "published_at": "2026-11-30T18:00:00+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
     "id": "5a3fd9a0e1bb020b",
     "url": "https://philpapers.org/rec/WANFHI",
     "title": "Wang, Bourne: From Human Innate Consciousness to Artificial Intelligence Expression Mechanisms: A Cross-Disciplinary Research Framework",
@@ -24,27 +552,11 @@
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
   },
   {
-    "id": "21991fc354a646fb",
-    "url": "https://philpapers.org/rec/MARSDI-12",
-    "title": "Marcovich, Barry: Structural Duality II: From Bounded Observation to Unbounded Projection",
-    "source": "PhilPapers",
-    "published_at": "2026-11-30T17:39:58.858740+00:00",
-    "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
-  },
-  {
     "id": "4344d63aba2f16a7",
     "url": "https://philpapers.org/rec/HUAATO-10",
     "title": "Huang, Wanhong: A Three-Register Operator Formalism for Initial Manifesture Norm Formation",
     "source": "PhilPapers",
     "published_at": "2026-11-30T17:39:58.858363+00:00",
-    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
-  },
-  {
-    "id": "630e13ceed3a8181",
-    "url": "https://philpapers.org/rec/FRUTIO-3",
-    "title": "Fruchter, Peter: The Incommensurability of Error and Nonsense: An AI Hallucination Interception and Creativity Blueprint",
-    "source": "PhilPapers",
-    "published_at": "2026-11-30T17:39:58.858262+00:00",
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
   },
   {
@@ -64,36 +576,12 @@
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
   },
   {
-    "id": "a3ca434bd675db57",
-    "url": "https://philpapers.org/rec/HUASON",
-    "title": "Huang, Wanhong: Strategies of Neutrality: A Discussion from a Dynamical Systems Perspective",
-    "source": "PhilPapers",
-    "published_at": "2026-11-30T17:39:58.857889+00:00",
-    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
-  },
-  {
     "id": "a2d2df31214f6614",
     "url": "https://philpapers.org/rec/MARTSO-133",
     "title": "Marcovich, Barry: The Structure of the Cosmos: One Clock, Many Pasts",
     "source": "PhilPapers",
     "published_at": "2026-11-30T17:39:58.857703+00:00",
     "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
-  },
-  {
-    "id": "bb800b2f58182052",
-    "url": "https://philpapers.org/rec/HUAPET",
-    "title": "Huang, Wanhong: Provisional Empirical Tests of the Criticality Hypothesis of International Politics: Multi-Scale Evidence, Statistical Falsification, Topological Diagnostics, and Custodial Governance (1945–2026)",
-    "source": "PhilPapers",
-    "published_at": "2026-11-30T17:39:58.857483+00:00",
-    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
-  },
-  {
-    "id": "d8878725e258ba0a",
-    "url": "https://philpapers.org/rec/MARPAS-28",
-    "title": "Marcovich, Barry: Perspective as Structure: Special Relativity and the Observer's Present",
-    "source": "PhilPapers",
-    "published_at": "2026-11-30T17:39:58.857268+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
   },
   {
     "id": "1fccb597a4dbc86b",
@@ -120,46 +608,6 @@
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
   },
   {
-    "id": "fe2788756ed14328",
-    "url": "https://philpapers.org/rec/GUOSIT-15",
-    "title": "Guo, Zhiyi: Studies in the Philosophy of Language (14): Grice’s Cooperative Principle and Super-Existence Speech Act Theory",
-    "source": "PhilPapers",
-    "published_at": "2026-11-30T17:39:58.856546+00:00",
-    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
-  },
-  {
-    "id": "f9daeb6c38e73574",
-    "url": "https://philpapers.org/rec/NIAMEA",
-    "title": "Niami, Morteza: modal erosion",
-    "source": "PhilPapers",
-    "published_at": "2026-11-30T17:39:58.856321+00:00",
-    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
-  },
-  {
-    "id": "e8ba1f8cd51ef305",
-    "url": "https://philpapers.org/rec/WATTID-2",
-    "title": "Waterman, Alastair: The Intrinsicality Dilemma: Acquaintance, Perspective and the Russellian Inference",
-    "source": "PhilPapers",
-    "published_at": "2026-11-30T17:39:58.856070+00:00",
-    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
-  },
-  {
-    "id": "0c5707c25a12b56f",
-    "url": "https://philpapers.org/rec/HUAUQY",
-    "title": "Huang, Gavin: 根本相互关系模型 — 万物理论的一种本体论替代方案(第一部分)",
-    "source": "PhilPapers",
-    "published_at": "2026-11-30T17:39:58.855944+00:00",
-    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
-  },
-  {
-    "id": "b2d550ba34609dbc",
-    "url": "https://philpapers.org/rec/HUAIIA-2",
-    "title": "Huang, Wanhong: Injustice in a Generative Behavioral Taxonomy",
-    "source": "PhilPapers",
-    "published_at": "2026-11-30T17:39:58.855479+00:00",
-    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
-  },
-  {
     "id": "79860af46c692191",
     "url": "https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html",
     "title": "How Many Species Still Exist?",
@@ -176,6 +624,14 @@
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
   },
   {
+    "id": "bc085519309b34bf",
+    "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+    "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+    "source": "BBC News",
+    "published_at": "2026-11-30T17:12:42+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
     "id": "45eda26c5a03e6fb",
     "url": "https://dailynous.com/2026/11/30/simply-a-matter-of-not-letting-the-student-get-away-with-anything-either-stylistically-or-philosophically/",
     "title": "“Simply a matter of not letting the student get away with anything, either stylistically or philosophically”",
@@ -184,12 +640,12 @@
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
   },
   {
-    "id": "8df9731d3875a73a",
-    "url": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
-    "title": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind",
-    "source": "The New York Times",
-    "published_at": "2026-11-30T17:06:27+00:00",
-    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+    "id": "1358b13c8c982386",
+    "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
+    "title": "Who are Spain's People's Party and what do they stand for?",
+    "source": "BBC News",
+    "published_at": "2026-11-30T17:08:12+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
   },
   {
     "id": "cdb3d5fd7f20518e",
@@ -224,6 +680,14 @@
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
   },
   {
+    "id": "4481b95065076892",
+    "url": "https://arxiv.org/abs/2611.41592v1",
+    "title": "Do Ionogram Images Improve Short-Term Forecasts of Post-Sunset Equatorial GNSS Scintillation?",
+    "source": "arXiv",
+    "published_at": "2026-11-30T16:42:46+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
     "id": "a8ed761010c49486",
     "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
     "title": "Hera reveals stadium-sized asteroid crater left after spacecraft impact",
@@ -232,12 +696,12 @@
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
   },
   {
-    "id": "08474c89615a51e1",
-    "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-    "title": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
-    "source": "The New York Times",
-    "published_at": "2026-11-30T16:05:33+00:00",
-    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+    "id": "a3bbf4d2e56b9081",
+    "url": "https://arxiv.org/abs/2611.41516v1",
+    "title": "Contribution of coronal holes to geoeffective events of solar cycle 25",
+    "source": "arXiv",
+    "published_at": "2026-11-30T16:12:17+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
   },
   {
     "id": "3b0e828cec1539e4",
@@ -277,14 +741,6 @@
     "title": "Spain's likely new leader looks to his right as coalition looms",
     "source": "BBC News",
     "published_at": "2026-11-30T15:36:37+00:00",
-    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
-  },
-  {
-    "id": "26d7e1db448bf2a9",
-    "url": "https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html",
-    "title": "Health Care Is the Affordability Crisis",
-    "source": "The New York Times",
-    "published_at": "2026-11-30T15:31:12+00:00",
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
   },
   {
@@ -344,14 +800,6 @@
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
   },
   {
-    "id": "743e01256c4db317",
-    "url": "https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html",
-    "title": "Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.",
-    "source": "The New York Times",
-    "published_at": "2026-11-30T13:38:40+00:00",
-    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
-  },
-  {
     "id": "737005c69634c59f",
     "url": "https://www.rockpapershotgun.com/nobodys-forcing-anybody-to-build-anything-they-dont-want-to-bethesda-exec-says-in-latest-attempt-to-suggest-everythings-hunky-dory-amid-xboxs-layoff-heavy-overhaul",
     "title": "\"Nobody's forcing anybody to build anything they don't want to\", Bethesda exec says in latest attempt to suggest everything's hunky dory amid Xbox's layoff-heavy overhaul",
@@ -408,12 +856,60 @@
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
   },
   {
+    "id": "d4d56bd8ed56cf54",
+    "url": "https://arxiv.org/abs/2611.41056v1",
+    "title": "Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model",
+    "source": "arXiv",
+    "published_at": "2026-11-30T12:35:06+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "2e91ea2767daeac0",
+    "url": "https://arxiv.org/abs/2611.41044v1",
+    "title": "Is Endpoint Matching All You Need for Lane Topology Reasoning?",
+    "source": "arXiv",
+    "published_at": "2026-11-30T12:31:03+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "64bdafec6e5bdf95",
+    "url": "https://arxiv.org/abs/2611.41027v1",
+    "title": "Reading Uncertainty from Frozen World Models for Visual Planning",
+    "source": "arXiv",
+    "published_at": "2026-11-30T12:23:34+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
     "id": "5f208720e2b3f638",
     "url": "https://preposterousuniverse.com/podcast/2026/11/30/376-sergiu-pasca-on-what-we-can-learn-from-artificial-brain-organoids/",
     "title": "376 | Sergiu Pasca on What We Can Learn from Artificial Brain Organoids",
     "source": "Mindscape",
     "published_at": "2026-11-30T12:21:48+00:00",
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "16550009d3647898",
+    "url": "https://arxiv.org/abs/2611.41022v1",
+    "title": "A Multimodal Data-Collection Framework Linking Avatar-Centric Observations and Operator-Centric Signals Through a Whole-Body Android Avatar",
+    "source": "arXiv",
+    "published_at": "2026-11-30T12:19:38+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "5159fed4746acec4",
+    "url": "https://arxiv.org/abs/2611.41017v1",
+    "title": "Four Logged Interactions for Control of New Shapes: A Frozen Vision-Language Model Meets Latent World Models",
+    "source": "arXiv",
+    "published_at": "2026-11-30T12:16:36+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "3549ca604ed95e7d",
+    "url": "https://arxiv.org/abs/2611.41012v1",
+    "title": "UNMAKE: Language-Agent Planning over Structured World States for Adaptive Dual-arm Robotic Disassembly",
+    "source": "arXiv",
+    "published_at": "2026-11-30T12:15:40+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
   },
   {
     "id": "e69c287b23d584e8",
@@ -424,12 +920,36 @@
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
   },
   {
+    "id": "9c0d9f9051159d05",
+    "url": "https://arxiv.org/abs/2611.41005v1",
+    "title": "TwinScaler: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification, and Simulation",
+    "source": "arXiv",
+    "published_at": "2026-11-30T12:09:52+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
     "id": "3823dacc68bcbafa",
     "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
     "title": "Russian tourist killed in South Africa hippo attack",
     "source": "BBC News",
     "published_at": "2026-11-30T12:09:09+00:00",
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "092c3181abc09f8c",
+    "url": "https://arxiv.org/abs/2611.41001v1",
+    "title": "Measuring the Planner in Latent World Model Evaluation",
+    "source": "arXiv",
+    "published_at": "2026-11-30T12:08:51+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "1ee71363d22c426e",
+    "url": "https://arxiv.org/abs/2611.40988v1",
+    "title": "Coarse Intent, Fine Physics: Returning Latent Forecasts to a Planning Agent",
+    "source": "arXiv",
+    "published_at": "2026-11-30T12:01:58+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
   },
   {
     "id": "c1916e11750d0fa0",
@@ -448,12 +968,44 @@
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
   },
   {
+    "id": "7443e1eb019e0589",
+    "url": "https://arxiv.org/abs/2611.40946v1",
+    "title": "RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling",
+    "source": "arXiv",
+    "published_at": "2026-11-30T11:29:21+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
     "id": "5896b1f60e567484",
     "url": "https://www.economist.com/podcasts/2026/11/30/reign-in-spain-the-right-wins-victory",
     "title": "Reign in Spain: the right wins victory",
     "source": "The Economist",
     "published_at": "2026-11-30T11:17:28+00:00",
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "4ee3f983ef83cc2d",
+    "url": "https://arxiv.org/abs/2611.40931v1",
+    "title": "RoboGrade: Measuring Robotic Execution Quality Beyond Binary Success",
+    "source": "arXiv",
+    "published_at": "2026-11-30T11:15:51+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "3d51ca0e2846ab60",
+    "url": "https://arxiv.org/abs/2611.40911v1",
+    "title": "RetrACER: Multi-Session Navigation Memory for Efficient Lifelong Spatio-Temporal Reasoning",
+    "source": "arXiv",
+    "published_at": "2026-11-30T11:05:34+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "9bddc1576d33ae8a",
+    "url": "https://arxiv.org/abs/2611.40909v1",
+    "title": "Experimental evaluation of verbal communications in collaborative human-robot transportation",
+    "source": "arXiv",
+    "published_at": "2026-11-30T11:04:33+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
   },
   {
     "id": "8914e4a9858784e9",
@@ -488,12 +1040,28 @@
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
   },
   {
+    "id": "ffc46b6fab824fb5",
+    "url": "https://arxiv.org/abs/2611.40898v1",
+    "title": "Where Does the Symmetry Break? Retrofitting a Sim-Trained RL Insertion Policy to Tilted Holes",
+    "source": "arXiv",
+    "published_at": "2026-11-30T10:49:54+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
     "id": "1ef197385d866eec",
     "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
     "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
     "source": "BBC News",
     "published_at": "2026-11-30T10:37:42+00:00",
     "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
+  },
+  {
+    "id": "7cd87a867a8d1690",
+    "url": "https://arxiv.org/abs/2611.40869v1",
+    "title": "GRAF-VLA: Gradient-Weighted Relevance Attribution for Flow-Matching Vision-Language-Action Models",
+    "source": "arXiv",
+    "published_at": "2026-11-30T10:24:35+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
   },
   {
     "id": "351f55b3aac70cae",
@@ -768,12 +1336,36 @@
     "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
   },
   {
+    "id": "6bc0d99c6455e42f",
+    "url": "https://arxiv.org/abs/2611.40260v1",
+    "title": "Short-Term Solar Proton Event Prediction with Energetic Electrons: Comparing Multivariate Interval-Based Ensembles and Neural Transformers",
+    "source": "arXiv",
+    "published_at": "2026-11-30T01:45:03+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
     "id": "3f5e7cb5b4bf2c68",
     "url": "https://www.noahpinion.blog/p/why-rabbits-0d2",
     "title": "Why rabbits?",
     "source": "Noahpinion",
     "published_at": "2026-11-30T01:01:33+00:00",
     "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
+  },
+  {
+    "id": "5f79fb5bfa98b6f7",
+    "url": "https://arxiv.org/abs/2611.40211v1",
+    "title": "A Conditional Normalizing Flow Prior for Auroral Electron Energy Spectra",
+    "source": "arXiv",
+    "published_at": "2026-11-30T00:47:37+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
+    "id": "410b66b90bceae03",
+    "url": "https://arxiv.org/abs/2611.40203v1",
+    "title": "A Mid-to-Low Latitudes Field-Aligned Current (FAC) System at Jupiter Revealed by Juno MAG",
+    "source": "arXiv",
+    "published_at": "2026-11-30T00:40:46+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
   },
   {
     "id": "b28b30087f76008b",
@@ -998,6 +1590,14 @@
     "source": "Closer to Truth",
     "published_at": "2026-11-29T17:00:05+00:00",
     "first_shown_at": "2026-11-29T23:31:06.285491+00:00"
+  },
+  {
+    "id": "dac0d0ef41cd3928",
+    "url": "https://arxiv.org/abs/2611.39822v1",
+    "title": "A 2D model of the heliosphere based on SDO coronal hole observations",
+    "source": "arXiv",
+    "published_at": "2026-11-29T16:14:48+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
   },
   {
     "id": "ed7d5a599c7f8148",
@@ -1488,6 +2088,14 @@
     "first_shown_at": "2026-11-28T23:07:15.818170+00:00"
   },
   {
+    "id": "e4b1014999c73d9d",
+    "url": "https://arxiv.org/abs/2611.39129v1",
+    "title": "Reaching the Shadowed Equator: Propagation of Radio Emissions in Planetary Magnetospheres",
+    "source": "arXiv",
+    "published_at": "2026-11-28T22:25:16+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
+  },
+  {
     "id": "7ef861107236d87d",
     "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
     "title": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang",
@@ -1606,6 +2214,14 @@
     "source": "Rock Paper Shotgun",
     "published_at": "2026-11-28T16:52:10+00:00",
     "first_shown_at": "2026-11-28T23:07:15.818170+00:00"
+  },
+  {
+    "id": "0985949917610c0d",
+    "url": "https://crochetcoralreef.org/artscience/hyperbolicspace/",
+    "title": "How to Crochet Hyperbolic Space",
+    "source": "Hacker News",
+    "published_at": "2026-11-28T16:49:41+00:00",
+    "first_shown_at": "2026-12-01T08:06:15.042867+00:00"
   },
   {
     "id": "8d6cdbff6f0d1696",
@@ -2582,621 +3198,5 @@
     "source": "Aeon",
     "published_at": "2026-11-27T11:00:00+00:00",
     "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "4ad589d73d81c77a",
-    "url": "https://psyche.co/turning-points/my-grandparents-music-drove-me-mad-now-it-carries-me-home",
-    "title": "Fairuz in the morning and Umm Kulthum at night",
-    "source": "Psyche",
-    "published_at": "2026-11-27T11:00:00+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "b1ca1afe0cb18798",
-    "url": "https://www.economist.com/britain/2026/11/27/the-economist-is-hiring-a-senior-producer-narrative-podcasts",
-    "title": "The Economist is hiring a Senior Producer, Narrative Podcasts",
-    "source": "The Economist",
-    "published_at": "2026-11-27T10:48:55+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "f710f86e081be16a",
-    "url": "https://www.economist.com/podcasts/2026/11/27/social-insecurity-numbers-the-money-behind-the-manosphere",
-    "title": "Social-insecurity numbers: the money behind the manosphere",
-    "source": "The Economist",
-    "published_at": "2026-11-27T10:46:33+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "9c744befbf70e004",
-    "url": "https://www.bbc.co.uk/news/articles/cq4gnj2ldkyzo?at_medium=RSS&at_campaign=rss",
-    "title": "Uganda to withdraw troops from DR Congo town amid diplomatic row",
-    "source": "BBC News",
-    "published_at": "2026-11-27T10:39:31+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "bf3ef2791b064834",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c69q8y5x03ywo?at_medium=RSS&at_campaign=rss",
-    "title": "Clashes mar European games as Macron condemns violence",
-    "source": "BBC News",
-    "published_at": "2026-11-27T10:24:24+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "82e0cf53ceab14e1",
-    "url": "https://www.economist.com/interactive/1843/2026/11/27/can-the-worlds-biggest-snack-firm-survive-the-ozempic-revolution",
-    "title": "Can the world’s biggest snack firm survive the Ozempic revolution?",
-    "source": "The Economist",
-    "published_at": "2026-11-27T10:20:35+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "0fd48d7c7ac202dc",
-    "url": "https://arxiv.org/abs/2611.37179v1",
-    "title": "Ballistic surfing acceleration: A physical alternative to diffusive shock acceleration for cosmic rays",
-    "source": "arXiv",
-    "published_at": "2026-11-27T10:11:15+00:00",
-    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
-  },
-  {
-    "id": "53860584cb1d5a7a",
-    "url": "https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html",
-    "title": "How to Live Calmly, Despite Stock Market Whiplash",
-    "source": "The New York Times",
-    "published_at": "2026-11-27T10:02:53+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "4a333fcbe8e5a315",
-    "url": "https://www.nytimes.com/2026/11/27/business/inflation-consumer-spending-trade-offs-holidays.html",
-    "title": "As Prices Rise, Americans Are Making Trade-Offs Rather Than Cutting Back",
-    "source": "The New York Times",
-    "published_at": "2026-11-27T10:02:41+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "336da795fdb3198f",
-    "url": "https://www.nytimes.com/2026/11/27/business/media/sam-bankman-fried-ftx-altruists.html",
-    "title": "2 TV Shows Take on Sam Bankman-Fried and FTX",
-    "source": "The New York Times",
-    "published_at": "2026-11-27T10:02:09+00:00",
-    "first_shown_at": "2026-11-28T00:52:11.457343+00:00"
-  },
-  {
-    "id": "ce897622e3d5e7c5",
-    "url": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
-    "title": "Why Some A.I. Evangelists Aren’t Bothered by the Potential for Human Extinction",
-    "source": "The New York Times",
-    "published_at": "2026-11-27T10:01:01+00:00",
-    "first_shown_at": "2026-11-28T00:52:11.457343+00:00"
-  },
-  {
-    "id": "85b927dded7fd8ad",
-    "url": "https://www.economist.com/culture/2026/11/27/why-museums-are-lending-out-precious-artefacts",
-    "title": "Why museums are lending out precious artefacts",
-    "source": "The Economist",
-    "published_at": "2026-11-27T09:39:57+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "5a76d107d15014bc",
-    "url": "https://www.bbc.co.uk/news/articles/cm879e5yxjq5o?at_medium=RSS&at_campaign=rss",
-    "title": "Guinea-Bissau's military leaders delay return to civilian rule until 2028",
-    "source": "BBC News",
-    "published_at": "2026-11-27T08:58:08+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "5830fbb716b048b2",
-    "url": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
-    "title": "Millions of wives in South Asia unprotected from marital rape - study",
-    "source": "BBC News",
-    "published_at": "2026-11-27T08:13:43+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "a2457849fb2564b1",
-    "url": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss",
-    "title": "Italy's former police chief rejected mafia inquiry allegations before death",
-    "source": "BBC News",
-    "published_at": "2026-11-27T07:28:10+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "4ea050fdfdc2f960",
-    "url": "https://www.bbc.co.uk/news/articles/cw4gnm3m9deno?at_medium=RSS&at_campaign=rss",
-    "title": "EU leaders fail to bridge budget splits as talks stall",
-    "source": "BBC News",
-    "published_at": "2026-11-27T06:11:55+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "346abff31045c9e5",
-    "url": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
-    "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
-    "source": "BBC News",
-    "published_at": "2026-11-27T06:09:31+00:00",
-    "first_shown_at": "2026-11-28T00:52:11.457343+00:00"
-  },
-  {
-    "id": "a07a9d9c0aff7436",
-    "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
-    "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-    "source": "BBC News",
-    "published_at": "2026-11-27T06:04:51+00:00",
-    "first_shown_at": "2026-11-28T00:52:11.457343+00:00"
-  },
-  {
-    "id": "49d953b6158bc344",
-    "url": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss",
-    "title": "Leaders clash in final Spain election debate as housing dominates run-in",
-    "source": "BBC News",
-    "published_at": "2026-11-27T06:03:39+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "4a00250ae60b20c8",
-    "url": "https://www.bbc.co.uk/news/articles/ck053e1d3ly1o?at_medium=RSS&at_campaign=rss",
-    "title": "Mushroom murderer Erin Patterson launches last-ditch High Court appeal",
-    "source": "BBC News",
-    "published_at": "2026-11-27T05:54:38+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "0ea27c10933a73ad",
-    "url": "https://www.bbc.co.uk/news/articles/c58j4pw9xjrlo?at_medium=RSS&at_campaign=rss",
-    "title": "Venezuela to scrap law that bars opposition from public office",
-    "source": "BBC News",
-    "published_at": "2026-11-27T05:35:10+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "d53161a2447da094",
-    "url": "https://www.nytimes.com/2026/11/27/world/asia/north-korea-defectors-children-school-seoul.html",
-    "title": "The Threat to a Sanctuary for Children of North Korean Defectors",
-    "source": "The New York Times",
-    "published_at": "2026-11-27T05:00:39+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "4676ce8024e5888a",
-    "url": "https://arxiv.org/abs/2611.36869v1",
-    "title": "Quantum-Inspired Evolutionary Optimization for Evaluation-Efficient Rotor Blade Aerodynamic Design",
-    "source": "arXiv",
-    "published_at": "2026-11-27T04:12:30+00:00",
-    "first_shown_at": "2026-11-30T17:44:08.811161+00:00"
-  },
-  {
-    "id": "6df1885e0ca617af",
-    "url": "https://philpapers.org/rec/HUATBB",
-    "title": "Huang, Wanhong: The Boundary Between Co-Existence And Generativity Colonization",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.126649+00:00",
-    "first_shown_at": "2026-11-25T16:26:13.836694+00:00"
-  },
-  {
-    "id": "8f0be9624fb7c5f2",
-    "url": "https://philpapers.org/rec/RUIRXQ",
-    "title": "Ruifeng, Liang: 相对信息论（RIF）v1.5：通过解码器测量相对信息",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.126610+00:00",
-    "first_shown_at": "2026-11-25T16:26:13.836694+00:00"
-  },
-  {
-    "id": "464d9ca52935f81c",
-    "url": "https://philpapers.org/rec/AMLHAI",
-    "title": "Amlima, Mawuvi: Hu-Sofia: An Introduction to the Knowledge System of Yeʋe",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.126557+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "d5d09977a03cc979",
-    "url": "https://philpapers.org/rec/FUJONA",
-    "title": "Fujie, Naoto: Operational Nihilism and Subtractive Neural Development: The Nine Bodily Practices, Sensorimotor Plasticity, and Embodied Spiking Neural Networks",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.126506+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "7537b12aa1c530db",
-    "url": "https://philpapers.org/rec/RAJWDS",
-    "title": "Rajkowski, Kamil: Wprowadzenie do strumienia geotraumy",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.126462+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "ae78242c61ad72ba",
-    "url": "https://philpapers.org/rec/HEYAAT-2",
-    "title": "Heyndels, Sybren: Abilities and the Snapshot Principle",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.126416+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "84d0e2a8b29b657a",
-    "url": "https://philpapers.org/rec/FUJXAP",
-    "title": "Fujie, Naoto: Xenophysics: Autonomous Physics through Operational-Shape Capture From Xenoscience",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.126291+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "e659643957ad9979",
-    "url": "https://philpapers.org/rec/RAJIIT",
-    "title": "Rajkowski, Kamil: Introduction into the Geotraumatic Flux",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.126240+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "a205aaa2285d8221",
-    "url": "https://philpapers.org/rec/NIAJBA",
-    "title": "Niami, Morteza: Jouissance, Belonging, and the Possibility of Subjective Reconfiguration",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.125977+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "e7fd23632860e400",
-    "url": "https://philpapers.org/rec/LEGWAT",
-    "title": "Legros, Jean-Pierre: Why adopt the complex dimension?",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.125933+00:00",
-    "first_shown_at": "2026-11-26T01:19:14.376011+00:00"
-  },
-  {
-    "id": "5d30cd370fc70829",
-    "url": "https://philpapers.org/rec/GRATTP-9",
-    "title": "Grassini Grimaldi, Alessandro: The Third Pinocchio: The Child Behind the Mask: Neurodivergence, Identity, Childhood and the Price of Belonging",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.125806+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "6cab344b9cacfb12",
-    "url": "https://philpapers.org/rec/YIMOCT",
-    "title": "Yimeng, Honglou: On Civilization: The Sole Instance of Transcending Survival, Anti-Civilizational Genes, and the \"Thin Red Line\" [论文明：超越生存的孤例、反文明基因与“细细的红线”]",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.125758+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "837cb5b2abe6fb74",
-    "url": "https://philpapers.org/rec/YIMOTA",
-    "title": "Yimeng, Honglou: 论伪超越的空中迷宫：对佛教概念闭环与神圣性赤字的本体论解剖 / On the Aerial Labyrinth of Pseudo-Transcendence: An Ontological Dissection of Buddhist Conceptual Closure and Sacredness Deficit",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.125701+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "359b23987405d247",
-    "url": "https://philpapers.org/rec/GUOSIT-12",
-    "title": "Guo, Zhiyi: Studies in the Philosophy of Language (13): Searle’s Collective Intentionality and Public Super-Existence",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.125570+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "6e16a17b2777f0a6",
-    "url": "https://philpapers.org/rec/GRAONO",
-    "title": "Grassini Grimaldi, Alessandro: One, No One and Autistic: From Maestro Pirandello to Monsieur Poirot",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.125519+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "75632a0cb0e3946b",
-    "url": "https://philpapers.org/rec/RUNDTS",
-    "title": "Rungta, Pranaw: Dissolving the Self: What It Means and What Meditation Is",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.125461+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "5a4746cd4c743714",
-    "url": "https://philpapers.org/rec/WATBIA-2",
-    "title": "Water, Nedko: BLOCKED INSIDE A HOMO SAPIENS",
-    "source": "PhilPapers",
-    "published_at": "2026-11-27T01:13:57.125218+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "94d2e60bc99c64ce",
-    "url": "https://www.bbc.co.uk/news/articles/ckm2mz3prq77o?at_medium=RSS&at_campaign=rss",
-    "title": "Major Thanksgiving storm brings flooding, flight delays across US",
-    "source": "BBC News",
-    "published_at": "2026-11-27T00:52:11+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "077b0a44636a8082",
-    "url": "https://www.nytimes.com/2026/11/26/us/pacifica-pier-collapse-el-nino-king-tides.html",
-    "title": "A City Fears the Loss of Its Pier After a Section Collapsed Into the Sea",
-    "source": "The New York Times",
-    "published_at": "2026-11-27T00:46:52+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "eb3c96ec7511ffe5",
-    "url": "https://www.nytimes.com/2026/11/26/us/iowa-detonation-family-thanksgiving.html",
-    "title": "After the Iowa Detonation, a Family Gathered for an Unusual Thanksgiving",
-    "source": "The New York Times",
-    "published_at": "2026-11-27T00:33:25+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "9c38890accf0f803",
-    "url": "https://arxiv.org/abs/2611.36724v1",
-    "title": "Actuator-Lag-Aligned Composite Learning for Adaptive Quadrotor Control Under a Rotor-Command Activity Budget",
-    "source": "arXiv",
-    "published_at": "2026-11-26T23:31:21+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "2bb481bd5914980b",
-    "url": "https://arxiv.org/abs/2611.36715v1",
-    "title": "MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies",
-    "source": "arXiv",
-    "published_at": "2026-11-26T23:01:54+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "2849aa9b4be4ef4a",
-    "url": "https://www.rockpapershotgun.com/dark-fantasy-and-sudoku-fuse-together-in-unholy-matrimony-in-dungoku-a-dungeon-crawling-twist-on-the-classic-puzzle-game",
-    "title": "Dark fantasy and sudoku fuse together in unholy matrimony in Dungoku, a dungeon crawling twist on the classic puzzle game",
-    "source": "Rock Paper Shotgun",
-    "published_at": "2026-11-26T22:50:40+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "48f2698c203100b8",
-    "url": "https://arxiv.org/abs/2611.36686v1",
-    "title": "Prediction of the Initial Magnetic Field Properties of the CMEs Based on Simulated L1 Dynamics",
-    "source": "arXiv",
-    "published_at": "2026-11-26T22:07:18+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "2ca7f9718ea892a7",
-    "url": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
-    "title": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
-    "source": "BBC News",
-    "published_at": "2026-11-26T22:06:20+00:00",
-    "first_shown_at": "2026-11-29T04:26:14.655992+00:00"
-  },
-  {
-    "id": "de7886af38eeebf3",
-    "url": "https://arxiv.org/abs/2611.36684v1",
-    "title": "Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability",
-    "source": "arXiv",
-    "published_at": "2026-11-26T22:05:22+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "f12611ab34368234",
-    "url": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
-    "title": "Diesel tanker carrying up to 7,000 tonnes capsizes near Ibiza, killing one",
-    "source": "BBC News",
-    "published_at": "2026-11-26T22:01:22+00:00",
-    "first_shown_at": "2026-11-26T16:00:20.961668+00:00"
-  },
-  {
-    "id": "e30ee3db824c2f54",
-    "url": "https://arxiv.org/abs/2611.36675v1",
-    "title": "Disentangling Kinematic, Magnetic, and Solar Wind Contributions to CME Arrival Time Prediction Using a Large MHD Simulation Grid",
-    "source": "arXiv",
-    "published_at": "2026-11-26T21:55:05+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "ba065e180e033166",
-    "url": "https://arxiv.org/abs/2611.36670v1",
-    "title": "LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?",
-    "source": "arXiv",
-    "published_at": "2026-11-26T21:48:33+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "7d58b3eba5adf246",
-    "url": "https://www.nytimes.com/2026/11/26/world/europe/peter-mandelson-epstein-uk.html",
-    "title": "U.K. Releases Files on Peter Mandelson, Ambassador Tied to Jeffrey Epstein",
-    "source": "The New York Times",
-    "published_at": "2026-11-26T21:40:09+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "037c081018eb12de",
-    "url": "https://www.rockpapershotgun.com/your-mothership-is-a-giant-pinball-machine-and-your-ball-is-its-defence-system-in-appulse-a-top-down-roguelite-shooter-thats-out-now",
-    "title": "Your mothership is a giant pinball machine and your ball is its defence system in Appulse, a top-down roguelite shooter that's out now",
-    "source": "Rock Paper Shotgun",
-    "published_at": "2026-11-26T21:31:10+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "a5a563c2a3a6d766",
-    "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-    "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-    "source": "BBC News",
-    "published_at": "2026-11-26T21:17:53+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "f3cccb1279fc931b",
-    "url": "https://electrek.co/2026/11/26/denver-man-cones-eggs-waymo-robotaxis/",
-    "title": "Denver man traps Waymo robotaxis with cones, eggs them at least 30 times",
-    "source": "Hacker News",
-    "published_at": "2026-11-26T21:16:41+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "cf429763edd407c7",
-    "url": "https://arxiv.org/abs/2611.36652v1",
-    "title": "Design and Fabrication of a Microinjector to Conduct Columnar Injection of Stem Cells for Treating Parkinson's Patients",
-    "source": "arXiv",
-    "published_at": "2026-11-26T21:15:36+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "77d7c052d12b229a",
-    "url": "https://www.nytimes.com/2026/11/26/nyregion/macys-thanksgiving-day-parade-empty-streets.html",
-    "title": "New Yorkers and Tourists Try to Salvage a Parade Day Postponed by Rain",
-    "source": "The New York Times",
-    "published_at": "2026-11-26T20:53:41+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "f11c3ce230d3d8ae",
-    "url": "https://www.nytimes.com/2026/11/26/business/dan-carney-dead.html",
-    "title": "Dan Carney Has Died. He Co-Founded Pizza Hut and Then Made It Ubiquitous.",
-    "source": "The New York Times",
-    "published_at": "2026-11-26T20:37:15+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "9913945b0e323e82",
-    "url": "https://arxiv.org/abs/2611.36620v1",
-    "title": "Multi-Robot Coordination via Stochastic Dynamic Games with Strategic Decentralized Sparse Estimation",
-    "source": "arXiv",
-    "published_at": "2026-11-26T20:24:15+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "a05b6db20d7bfea3",
-    "url": "https://www.nytimes.com/2026/11/25/nyregion/macys-thanksgiving-day-parade-marching-bands.html",
-    "title": "Macy’s Thanksgiving Day Parade Upends Plans and Adds Costs for Marching Bands",
-    "source": "The New York Times",
-    "published_at": "2026-11-26T20:21:00+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "0e8960eaf9b330bd",
-    "url": "https://arxiv.org/abs/2611.36613v1",
-    "title": "Structural recovery of multiaxis inertial signals during short-term saturation",
-    "source": "arXiv",
-    "published_at": "2026-11-26T20:06:15+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "7462a8c23f857b03",
-    "url": "https://www.cnn.com/2026/11/26/science/egypt-structure-buto-ancient-building-techniques",
-    "title": "Egyptian structure hidden beneath Nile mud for 2,600 years detected from space",
-    "source": "Hacker News",
-    "published_at": "2026-11-26T19:57:50+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "3e6c21abaed6cd42",
-    "url": "https://www.youtube.com/watch?v=WMh9UR2Q6PI",
-    "title": "Can Cognitive Science Test What Art Teaches Us? | W. Christopher Stewart",
-    "source": "Closer to Truth",
-    "published_at": "2026-11-26T19:30:26+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "e0c25974c0f3d27a",
-    "url": "https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&at_campaign=rss",
-    "title": "Watch: Roofs torn off and streets under water as severe weather hits US",
-    "source": "BBC News",
-    "published_at": "2026-11-26T19:26:16+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "e1961db97f2dd2d1",
-    "url": "https://arxiv.org/abs/2611.36594v1",
-    "title": "Tool Pose Estimation and Tracking Needs a Helping Hand",
-    "source": "arXiv",
-    "published_at": "2026-11-26T19:18:10+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "eb0a93722806ad7a",
-    "url": "https://www.france24.com/en/poland-says-will-create-no-fly-zone-at-ukraine-border-after-repeated-airspace-violations",
-    "title": "Poland to create no-fly zone at border after repeated airspace violations",
-    "source": "Hacker News",
-    "published_at": "2026-11-26T19:09:14+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "7a47553accc6644a",
-    "url": "https://arxiv.org/abs/2611.36564v1",
-    "title": "LEAP: Lean as Policy for Verifiable Robot Control",
-    "source": "arXiv",
-    "published_at": "2026-11-26T18:59:12+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "5ebfb82a14244ee9",
-    "url": "https://arxiv.org/abs/2611.36563v1",
-    "title": "The Right Kind of Wrong: Counterfactual Data for Reward Learning in Manipulation",
-    "source": "arXiv",
-    "published_at": "2026-11-26T18:58:21+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "a57b466f3ec0f954",
-    "url": "https://www.rockpapershotgun.com/hark-the-ghoul-is-a-victorian-gothic-dungeon-crawler-rpg-that-features-a-trench-coat-wearing-rat-man-who-wants-to-sell-you-rats-a-la-counterfeit-watches",
-    "title": "HARK THE GHOUL is a Victorian gothic dungeon crawler RPG that features a trench-coat-wearing rat man who wants to sell you rats a la counterfeit watches",
-    "source": "Rock Paper Shotgun",
-    "published_at": "2026-11-26T18:53:30+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "00d35bc0a5bcbb44",
-    "url": "https://arxiv.org/abs/2611.36555v1",
-    "title": "Entropy-based coordination for maintenance tasks of an autonomous mobile robot system",
-    "source": "arXiv",
-    "published_at": "2026-11-26T18:51:26+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "3bd95286aca87ad7",
-    "url": "https://arxiv.org/abs/2611.36535v1",
-    "title": "Peeled Depth as a Unified Action Interface for Dexterous World Models",
-    "source": "arXiv",
-    "published_at": "2026-11-26T18:36:58+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "287cdc3a4bb1a24c",
-    "url": "https://www.rockpapershotgun.com/warhammer-40000-space-marine-2s-latest-updates-introduces-a-weekly-clash-mode-that-shakes-up-pvp-with-some-constricting-modifiers",
-    "title": "Warhammer 40,000: Space Marine 2's latest updates introduces a Weekly Clash mode that shakes up PvP with some constricting modifiers",
-    "source": "Rock Paper Shotgun",
-    "published_at": "2026-11-26T17:58:30+00:00",
-    "first_shown_at": "2026-11-27T01:18:06.716059+00:00"
-  },
-  {
-    "id": "74309f46991fcaf7",
-    "url": "https://www.nytimes.com/2026/11/26/science/john-urschel-ai-nfl-math.html",
-    "title": "The N.F.L. Player Who Left Football for Math",
-    "source": "The New York Times",
-    "published_at": "2026-11-26T17:48:20+00:00",
-    "first_shown_at": "2026-11-27T15:49:17.989061+00:00"
-  },
-  {
-    "id": "264e615b0dbf5804",
-    "url": "https://arxiv.org/abs/2611.36455v1",
-    "title": "Groups Shape Futures, Futures Define Groups: Hypothesis-Conditioned Hypergraph Flow Matching for Collective Motion Forecasting",
-    "source": "arXiv",
-    "published_at": "2026-11-26T17:40:44+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "169e3caa15a1fdfc",
-    "url": "https://arxiv.org/abs/2611.36447v1",
-    "title": "Transformer-Guided Short-Horizon Predictive Control for Multirotor Landing on Moving Offshore Decks: Computation and Terminal Feasibility",
-    "source": "arXiv",
-    "published_at": "2026-11-26T17:35:17+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
-  },
-  {
-    "id": "ef549cda35028e48",
-    "url": "https://arxiv.org/abs/2611.36445v1",
-    "title": "Apollo World: Building Driveable Worlds at Scale",
-    "source": "arXiv",
-    "published_at": "2026-11-26T17:34:23+00:00",
-    "first_shown_at": "2026-11-30T04:58:15.257483+00:00"
   }
 ]
